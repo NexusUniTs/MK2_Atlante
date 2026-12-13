@@ -1,7 +1,15 @@
-Questo repository contiene la documentazione e i file relativi al progetto del club Nexus Robotics: una piattaforma robotica capace di mantenere in equilibrio una pallina metallica su un piano touch, e di muoverla secondo pattern richiesti, tramite un controllo PID.
+# MK2 – Atlante
 
-> **Stato del progetto**: la progettazione meccanica è conclusa. La programmazione e i test sono ancora in corso.
-> 
+![MK2 – Atlante](Progettazione%20meccanica/Assieme.png)
+
+> **Progetto in corso.**
+
+Questo repository contiene la documentazione e i file relativi al secondo progetto del club Nexus Robotics: una piattaforma robotica capace di mantenere in equilibrio una pallina metallica su un piano touch e di muoverla secondo pattern richiesti, tramite un controllo PID.
+
+Il nome richiama il titano Atlante, che sorregge il mondo sulle spalle: come lui, la piattaforma tiene in equilibrio una sfera.
+
+**Anno:** 2026 · **Progetto precedente:** [MK1 – Arianna di Creta](LINK_MK1)
+
 
 ## Funzionamento
 
@@ -9,28 +17,28 @@ Il robot è composto da un piatto touch resistivo rettangolare, sul quale rotola
 
 ## Struttura del repository
 
-- **`Progettazione meccanica/`** – File di progettazione Fusion 360 dell'assieme completo (`Assieme.f3z` e `Assieme.stl`), immagine di anteprima (`Assieme.png`)
-- **`Programmazione/`** – Codice del controllo PID e gestione servomotori *(in fase di sviluppo)*
+- **`Progettazione meccanica/`** – Progetto Fusion 360 dell'assieme completo (`Assieme.f3z`, `Assieme.stl`) e immagine di anteprima (`Assieme.png`)
+- **`Programmazione/`** – Codice Python del controllo PID e della gestione dei servomotori *(in sviluppo)*
+  - **`Test/`** – Controller e monitor con simulazione 3D, da testare sul robot (vedere `mk2_monitor_README.md`)
+- **`Teoria/`** – Calcoli di cinematica inversa della piattaforma
 
 ## Componenti principali
 
-| **Componente** | **Modello** | **Quantità** |
-| --- | --- | --- |
-| Micro controllore | Raspberry Pi 4 o 5 | 1 |
-| Servomotori | Servo da almeno 17 kg·cm | 3 |
-| Driver servo | Scheda driver PCA9685 | 1 |
-| Sensore posizione | Wire resistive touch panel (interfaccia USB) | 1 |
-| Snodi | Rod end ball joint | 3 |
-| Pallina | Pallina di test da 50g | 5 |
-| Alimentatore | Alimentatore 5V (dedicato al driver PCA9685) | 1 |
-| Varie | Cavi, viti M3 | vari |
+- Raspberry Pi 5 (o 4)
+- 3 servomotori da almeno 17 kg·cm
+- Driver servo PCA9685
+- Pannello touch resistivo (interfaccia USB)
+- 3 snodi rod end ball joint
+- Pallina metallica da 50 g
+- Alimentatore 5V dedicato ai servomotori
+- Parti stampate in 3D (PLA)
 
-*Costi stimati indicativamente; per note aggiuntive sull'alimentazione vedi la documentazione completa.*
+Per l'elenco completo, con quantità e costi, vedere la [documentazione](Documentazione.md#3-componenti).
 
-## Documentazione completa
+## Documentazione
 
-Per il dettaglio su progettazione meccanica, assemblaggio, software e attivazione, consulta la documentazione disponibile nella home page del repository.
+La documentazione su progettazione meccanica, assemblaggio, software e attivazione è in [Documentazione.md](Documentazione.md). *Alcune sezioni (calibrazione, setup del software, interfaccia) sono ancora da completare.*
 
 ## Licenza
 
-Vedi il file `LICENSE` nella home page del repository.
+Distribuito con licenza MIT. Vedere il file [LICENSE](LICENSE).
